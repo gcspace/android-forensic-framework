@@ -1,0 +1,118 @@
+{
+ "tasks": {
+  "ransom": {
+   "target_normal_share": 0.7742,
+   "random_split": {
+    "mean": 0.8761,
+    "std": 0.0375,
+    "min": 0.8129,
+    "max": 0.9355,
+    "n_seeds": 10
+   },
+   "by_k": {
+    "1": {
+     "n_draw": 12,
+     "n_test": 85,
+     "normal_share": 0.5882,
+     "raw_mean": 0.8696,
+     "raw_std": 0.0227,
+     "raw_min": 0.8353,
+     "raw_max": 0.9176,
+     "adj_mean": 0.9029,
+     "adj_std": 0.0272,
+     "adj_min": 0.8555,
+     "adj_max": 0.9548
+    },
+    "2": {
+     "n_draw": 8,
+     "n_test": 135,
+     "normal_share": 0.7407,
+     "raw_mean": 0.8917,
+     "raw_std": 0.0189,
+     "raw_min": 0.8593,
+     "raw_max": 0.9111,
+     "adj_mean": 0.8969,
+     "adj_std": 0.0194,
+     "adj_min": 0.8645,
+     "adj_max": 0.9174
+    },
+    "3": {
+     "n_draw": 8,
+     "n_test": 185,
+     "normal_share": 0.8108,
+     "raw_mean": 0.9054,
+     "raw_std": 0.0119,
+     "raw_min": 0.8919,
+     "raw_max": 0.9297,
+     "adj_mean": 0.8998,
+     "adj_std": 0.0114,
+     "adj_min": 0.8877,
+     "adj_max": 0.9226
+    }
+   },
+   "gap": {
+    "raw_gap_pp": 0.65,
+    "ratio_effect_pp": -3.33,
+    "residual_pp": -2.68,
+    "residual_in_sd": -0.71
+   }
+  },
+  "three_class": {
+   "target_normal_share": 0.5063,
+   "random_split": {
+    "mean": 0.7857,
+    "std": 0.011,
+    "min": 0.7722,
+    "max": 0.8059,
+    "n_seeds": 10
+   },
+   "by_k": {
+    "1": {
+     "n_draw": 12,
+     "n_test": 167,
+     "normal_share": 0.2994,
+     "raw_mean": 0.7415,
+     "raw_std": 0.0204,
+     "raw_min": 0.6946,
+     "raw_max": 0.7725,
+     "adj_mean": 0.7588,
+     "adj_std": 0.034,
+     "adj_min": 0.6785,
+     "adj_max": 0.8101
+    },
+    "2": {
+     "n_draw": 8,
+     "n_test": 217,
+     "normal_share": 0.4608,
+     "raw_mean": 0.7627,
+     "raw_std": 0.0197,
+     "raw_min": 0.7235,
+     "raw_max": 0.7834,
+     "adj_mean": 0.7648,
+     "adj_std": 0.0207,
+     "adj_min": 0.7232,
+     "adj_max": 0.7865
+    },
+    "3": {
+     "n_draw": 8,
+     "n_test": 267,
+     "normal_share": 0.5618,
+     "raw_mean": 0.7678,
+     "raw_std": 0.0205,
+     "raw_min": 0.7303,
+     "raw_max": 0.7978,
+     "adj_mean": 0.7688,
+     "adj_std": 0.0179,
+     "adj_min": 0.7367,
+     "adj_max": 0.7949
+    }
+   },
+   "gap": {
+    "raw_gap_pp": 4.42,
+    "ratio_effect_pp": -1.73,
+    "residual_pp": 2.69,
+    "residual_in_sd": 2.44
+   }
+  }
+ }
+}

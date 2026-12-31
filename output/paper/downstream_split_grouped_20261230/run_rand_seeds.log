@@ -1,0 +1,23 @@
+[ransom] seed=42 acc=0.9355 tpr=0.8286 tnr=0.9667 n=155 normal=77.4%
+[ransom] seed=7 acc=0.8774 tpr=0.7714 tnr=0.9083 n=155 normal=77.4%
+[ransom] seed=2024 acc=0.9097 tpr=0.7143 tnr=0.9667 n=155 normal=77.4%
+[ransom] seed=0 acc=0.8258 tpr=0.6000 tnr=0.8917 n=155 normal=77.4%
+[ransom] seed=1 acc=0.8839 tpr=0.7143 tnr=0.9333 n=155 normal=77.4%
+[ransom] seed=2 acc=0.8903 tpr=0.7429 tnr=0.9333 n=155 normal=77.4%
+[ransom] seed=3 acc=0.8645 tpr=0.6000 tnr=0.9417 n=155 normal=77.4%
+[ransom] seed=5 acc=0.8129 tpr=0.4286 tnr=0.9250 n=155 normal=77.4%
+[ransom] seed=11 acc=0.8581 tpr=0.5429 tnr=0.9500 n=155 normal=77.4%
+[ransom] seed=99 acc=0.9032 tpr=0.6571 tnr=0.9750 n=155 normal=77.4%
+== ransom 随机划分 10 种子：0.8761±0.0375 [0.8129, 0.9355]
+[three_class] seed=42 acc=0.7890 tpr=0.7863 tnr=0.7917 n=237 normal=50.6%
+[three_class] seed=7 acc=0.7764 tpr=0.8034 tnr=0.7500 n=237 normal=50.6%
+[three_class] seed=2024 acc=0.7806 tpr=0.7607 tnr=0.8000 n=237 normal=50.6%
+[three_class] seed=0 acc=0.7764 tpr=0.8034 tnr=0.7500 n=237 normal=50.6%
+[three_class] seed=1 acc=0.7890 tpr=0.8120 tnr=0.7667 n=237 normal=50.6%
+[three_class] seed=2 acc=0.7975 tpr=0.7949 tnr=0.8000 n=237 normal=50.6%
+[three_class] seed=3 acc=0.7764 tpr=0.7265 tnr=0.8250 n=237 normal=50.6%
+[three_class] seed=5 acc=0.8059 tpr=0.7607 tnr=0.8500 n=237 normal=50.6%
+[three_class] seed=11 acc=0.7932 tpr=0.7863 tnr=0.8000 n=237 normal=50.6%
+[three_class] seed=99 acc=0.7722 tpr=0.7179 tnr=0.8250 n=237 normal=50.6%
+== three_class 随机划分 10 种子：0.7857±0.0110 [0.7722, 0.8059]
+written: D:\REV3\20_paper\r3_class_reweight\rand_seeds.json

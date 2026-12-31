@@ -1,0 +1,77 @@
+cache entries: 0
+
+===== ransom =====
+样本 775（正常 600 原子/12 轮，恶意 175 原子/5 轮）
+随机8:2  acc=0.9355 tpr=0.8286 tnr=0.9667 n=155 正常占比=77.4%
+  [ransom|k=1] acc=0.8706 tpr=0.7714 tnr=0.9400 n=85 normal=58.8% (11s)
+  [ransom|k=1] acc=0.8588 tpr=0.7429 tnr=0.9400 n=85 normal=58.8% (6422s)
+  [ransom|k=1] acc=0.8706 tpr=0.7429 tnr=0.9600 n=85 normal=58.8% (39s)
+  [ransom|k=1] acc=0.8471 tpr=0.7429 tnr=0.9200 n=85 normal=58.8% (13s)
+  [ransom|k=1] acc=0.8824 tpr=0.8000 tnr=0.9400 n=85 normal=58.8% (11s)
+  [ransom|k=1] acc=0.8941 tpr=0.7429 tnr=1.0000 n=85 normal=58.8% (12s)
+  [ransom|k=1] acc=0.8353 tpr=0.7714 tnr=0.8800 n=85 normal=58.8% (10s)
+  [ransom|k=1] acc=0.8824 tpr=0.7714 tnr=0.9600 n=85 normal=58.8% (10s)
+  [ransom|k=1] acc=0.8471 tpr=0.7429 tnr=0.9200 n=85 normal=58.8% (10s)
+  [ransom|k=1] acc=0.8588 tpr=0.7714 tnr=0.9200 n=85 normal=58.8% (10s)
+  [ransom|k=1] acc=0.9176 tpr=0.8000 tnr=1.0000 n=85 normal=58.8% (10s)
+  [ransom|k=1] acc=0.8706 tpr=0.7714 tnr=0.9400 n=85 normal=58.8% (10s)
+k=1 汇总：acc 0.8696±0.0227 [0.8353, 0.9176] 正常占比 58.8%
+  [ransom|k=2] acc=0.8963 tpr=0.8000 tnr=0.9300 n=135 normal=74.1% (9s)
+  [ransom|k=2] acc=0.8593 tpr=0.7429 tnr=0.9000 n=135 normal=74.1% (10s)
+  [ransom|k=2] acc=0.9111 tpr=0.7714 tnr=0.9600 n=135 normal=74.1% (10s)
+  [ransom|k=2] acc=0.9111 tpr=0.7714 tnr=0.9600 n=135 normal=74.1% (10s)
+  [ransom|k=2] acc=0.8963 tpr=0.8000 tnr=0.9300 n=135 normal=74.1% (11s)
+  [ransom|k=2] acc=0.8963 tpr=0.7714 tnr=0.9400 n=135 normal=74.1% (10s)
+  [ransom|k=2] acc=0.8667 tpr=0.7714 tnr=0.9000 n=135 normal=74.1% (10s)
+  [ransom|k=2] acc=0.8963 tpr=0.7714 tnr=0.9400 n=135 normal=74.1% (11s)
+k=2 汇总：acc 0.8917±0.0189 [0.8593, 0.9111] 正常占比 74.1%
+  [ransom|k=3] acc=0.9081 tpr=0.8000 tnr=0.9333 n=185 normal=81.1% (10s)
+  [ransom|k=3] acc=0.8973 tpr=0.7714 tnr=0.9267 n=185 normal=81.1% (9s)
+  [ransom|k=3] acc=0.9027 tpr=0.7429 tnr=0.9400 n=185 normal=81.1% (9s)
+  [ransom|k=3] acc=0.9027 tpr=0.8000 tnr=0.9267 n=185 normal=81.1% (9s)
+  [ransom|k=3] acc=0.8973 tpr=0.7714 tnr=0.9267 n=185 normal=81.1% (10s)
+  [ransom|k=3] acc=0.8919 tpr=0.8000 tnr=0.9133 n=185 normal=81.1% (11s)
+  [ransom|k=3] acc=0.9135 tpr=0.8000 tnr=0.9400 n=185 normal=81.1% (10s)
+  [ransom|k=3] acc=0.9297 tpr=0.7714 tnr=0.9667 n=185 normal=81.1% (9s)
+k=3 汇总：acc 0.9054±0.0119 [0.8919, 0.9297] 正常占比 81.1%
+折算：分组划分按 77.42% 正常比例 → 0.9019（原 0.8706，随机 0.9355）
+差值分解：总差 6.49 pp = 比例效应 3.13 pp + 同比例下剩余 3.36 pp
+
+===== three_class =====
+样本 1185（正常 600 原子/12 轮，恶意 585 原子/15 轮）
+随机8:2  acc=0.7890 tpr=0.7863 tnr=0.7917 n=237 正常占比=50.6%
+  [three_class|k=1] acc=0.7725 tpr=0.7179 tnr=0.9000 n=167 normal=29.9% (19s)
+  [three_class|k=1] acc=0.7425 tpr=0.7436 tnr=0.7400 n=167 normal=29.9% (20s)
+  [three_class|k=1] acc=0.7186 tpr=0.7009 tnr=0.7600 n=167 normal=29.9% (19s)
+  [three_class|k=1] acc=0.6946 tpr=0.7179 tnr=0.6400 n=167 normal=29.9% (18s)
+  [three_class|k=1] acc=0.7545 tpr=0.7265 tnr=0.8200 n=167 normal=29.9% (18s)
+  [three_class|k=1] acc=0.7545 tpr=0.7094 tnr=0.8600 n=167 normal=29.9% (19s)
+  [three_class|k=1] acc=0.7246 tpr=0.7009 tnr=0.7800 n=167 normal=29.9% (19s)
+  [three_class|k=1] acc=0.7485 tpr=0.7009 tnr=0.8600 n=167 normal=29.9% (18s)
+  [three_class|k=1] acc=0.7425 tpr=0.7265 tnr=0.7800 n=167 normal=29.9% (19s)
+  [three_class|k=1] acc=0.7485 tpr=0.7094 tnr=0.8400 n=167 normal=29.9% (18s)
+  [three_class|k=1] acc=0.7425 tpr=0.7265 tnr=0.7800 n=167 normal=29.9% (20s)
+  [three_class|k=1] acc=0.7545 tpr=0.7179 tnr=0.8400 n=167 normal=29.9% (18s)
+k=1 汇总：acc 0.7415±0.0204 [0.6946, 0.7725] 正常占比 29.9%
+  [three_class|k=2] acc=0.7696 tpr=0.7521 tnr=0.7900 n=217 normal=46.1% (19s)
+  [three_class|k=2] acc=0.7235 tpr=0.7265 tnr=0.7200 n=217 normal=46.1% (18s)
+  [three_class|k=2] acc=0.7604 tpr=0.7350 tnr=0.7900 n=217 normal=46.1% (19s)
+  [three_class|k=2] acc=0.7834 tpr=0.7521 tnr=0.8200 n=217 normal=46.1% (18s)
+  [three_class|k=2] acc=0.7788 tpr=0.7521 tnr=0.8100 n=217 normal=46.1% (21s)
+  [three_class|k=2] acc=0.7512 tpr=0.7436 tnr=0.7600 n=217 normal=46.1% (18s)
+  [three_class|k=2] acc=0.7558 tpr=0.7179 tnr=0.8000 n=217 normal=46.1% (17s)
+  [three_class|k=2] acc=0.7788 tpr=0.7521 tnr=0.8100 n=217 normal=46.1% (17s)
+k=2 汇总：acc 0.7627±0.0197 [0.7235, 0.7834] 正常占比 46.1%
+  [three_class|k=3] acc=0.7603 tpr=0.7778 tnr=0.7467 n=267 normal=56.2% (16s)
+  [three_class|k=3] acc=0.7303 tpr=0.7949 tnr=0.6800 n=267 normal=56.2% (16s)
+  [three_class|k=3] acc=0.7790 tpr=0.7863 tnr=0.7733 n=267 normal=56.2% (17s)
+  [three_class|k=3] acc=0.7715 tpr=0.7949 tnr=0.7533 n=267 normal=56.2% (16s)
+  [three_class|k=3] acc=0.7528 tpr=0.7607 tnr=0.7467 n=267 normal=56.2% (16s)
+  [three_class|k=3] acc=0.7678 tpr=0.7863 tnr=0.7533 n=267 normal=56.2% (17s)
+  [three_class|k=3] acc=0.7828 tpr=0.7521 tnr=0.8067 n=267 normal=56.2% (17s)
+  [three_class|k=3] acc=0.7978 tpr=0.7692 tnr=0.8200 n=267 normal=56.2% (16s)
+k=3 汇总：acc 0.7678±0.0205 [0.7303, 0.7978] 正常占比 56.2%
+折算：分组划分按 50.63% 正常比例 → 0.7797（原 0.7545，随机 0.7890）
+差值分解：总差 3.45 pp = 比例效应 2.52 pp + 同比例下剩余 0.93 pp
+
+saved D:\REV3\20_paper\r3_class_reweight\results.json

@@ -1,0 +1,1305 @@
+{
+  "generated_at": "2026-12-30 19:31:30",
+  "data_dir": "D:\\REV3\\_frozen_20261230\\02_paper_evidence\\output_paper\\table5_6_and_fig3_timing",
+  "script": "D:\\REV3\\20_paper\\r3_class_reweight\\r3_class_reweight.py",
+  "tasks": {
+    "ransom": {
+      "n_samples": 775,
+      "n_normal_atoms": 600,
+      "n_normal_runs": 12,
+      "n_mal_runs": 5,
+      "normal_run_families": [
+        "api33_baseline_50_priority_w1(W=1)",
+        "api33_baseline_50_priority_w2(W=2)",
+        "api33_baseline_50_priority_w3(W=3)"
+      ],
+      "random_8_2": {
+        "acc": 0.9355,
+        "cm": [
+          116,
+          4,
+          6,
+          29
+        ],
+        "n_test": 155,
+        "normal_share": 0.7742,
+        "tpr": 0.8286,
+        "tnr": 0.9667,
+        "precision": 0.8788,
+        "recall": 0.8286
+      },
+      "group_k1_original": {
+        "acc": 0.8706,
+        "tpr": 0.7714,
+        "tnr": 0.94,
+        "cm": [
+          47,
+          3,
+          8,
+          27
+        ],
+        "n_test": 85,
+        "normal_share": 0.5882,
+        "test_runs": [
+          "api33_baseline_50_priority_w3_on_wm3_r2.json",
+          "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+        ]
+      },
+      "group_by_k": {
+        "1": {
+          "n_draw": 12,
+          "acc_mean": 0.8696,
+          "acc_sd": 0.0227,
+          "acc_min": 0.8353,
+          "acc_max": 0.9176,
+          "tpr_mean": 0.7643,
+          "tnr_mean": 0.9433,
+          "normal_share": 0.5882
+        },
+        "2": {
+          "n_draw": 8,
+          "acc_mean": 0.8917,
+          "acc_sd": 0.0189,
+          "acc_min": 0.8593,
+          "acc_max": 0.9111,
+          "tpr_mean": 0.775,
+          "tnr_mean": 0.9325,
+          "normal_share": 0.7407
+        },
+        "3": {
+          "n_draw": 8,
+          "acc_mean": 0.9054,
+          "acc_sd": 0.0119,
+          "acc_min": 0.8919,
+          "acc_max": 0.9297,
+          "tpr_mean": 0.7821,
+          "tnr_mean": 0.9342,
+          "normal_share": 0.8108
+        }
+      },
+      "group_rows": {
+        "1": [
+          {
+            "acc": 0.8706,
+            "tnr": 0.94,
+            "tpr": 0.7714,
+            "cm": [
+              47,
+              3,
+              8,
+              27
+            ],
+            "n_test": 85,
+            "normal_share": 0.5882,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r1.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 10.9
+          },
+          {
+            "acc": 0.8588,
+            "tnr": 0.94,
+            "tpr": 0.7429,
+            "cm": [
+              47,
+              3,
+              9,
+              26
+            ],
+            "n_test": 85,
+            "normal_share": 0.5882,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r2.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 6422.5
+          },
+          {
+            "acc": 0.8706,
+            "tnr": 0.96,
+            "tpr": 0.7429,
+            "cm": [
+              48,
+              2,
+              9,
+              26
+            ],
+            "n_test": 85,
+            "normal_share": 0.5882,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r3.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 39.3
+          },
+          {
+            "acc": 0.8471,
+            "tnr": 0.92,
+            "tpr": 0.7429,
+            "cm": [
+              46,
+              4,
+              9,
+              26
+            ],
+            "n_test": 85,
+            "normal_share": 0.5882,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r4.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 12.7
+          },
+          {
+            "acc": 0.8824,
+            "tnr": 0.94,
+            "tpr": 0.8,
+            "cm": [
+              47,
+              3,
+              7,
+              28
+            ],
+            "n_test": 85,
+            "normal_share": 0.5882,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 11.3
+          },
+          {
+            "acc": 0.8941,
+            "tnr": 1.0,
+            "tpr": 0.7429,
+            "cm": [
+              50,
+              0,
+              9,
+              26
+            ],
+            "n_test": 85,
+            "normal_share": 0.5882,
+            "test_runs": [
+              "api33_baseline_50_priority_w2_on_wm2_r1.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 12.3
+          },
+          {
+            "acc": 0.8353,
+            "tnr": 0.88,
+            "tpr": 0.7714,
+            "cm": [
+              44,
+              6,
+              8,
+              27
+            ],
+            "n_test": 85,
+            "normal_share": 0.5882,
+            "test_runs": [
+              "api33_baseline_50_priority_w2_on_wm2_r2.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 10.1
+          },
+          {
+            "acc": 0.8824,
+            "tnr": 0.96,
+            "tpr": 0.7714,
+            "cm": [
+              48,
+              2,
+              8,
+              27
+            ],
+            "n_test": 85,
+            "normal_share": 0.5882,
+            "test_runs": [
+              "api33_baseline_50_priority_w2_on_wm2_r3.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 10.2
+          },
+          {
+            "acc": 0.8471,
+            "tnr": 0.92,
+            "tpr": 0.7429,
+            "cm": [
+              46,
+              4,
+              9,
+              26
+            ],
+            "n_test": 85,
+            "normal_share": 0.5882,
+            "test_runs": [
+              "api33_baseline_50_priority_w2_on_wm2_r4.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 10.2
+          },
+          {
+            "acc": 0.8588,
+            "tnr": 0.92,
+            "tpr": 0.7714,
+            "cm": [
+              46,
+              4,
+              8,
+              27
+            ],
+            "n_test": 85,
+            "normal_share": 0.5882,
+            "test_runs": [
+              "api33_baseline_50_priority_w2_on_wm2_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 10.2
+          },
+          {
+            "acc": 0.9176,
+            "tnr": 1.0,
+            "tpr": 0.8,
+            "cm": [
+              50,
+              0,
+              7,
+              28
+            ],
+            "n_test": 85,
+            "normal_share": 0.5882,
+            "test_runs": [
+              "api33_baseline_50_priority_w3_on_wm3_r1.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 10.0
+          },
+          {
+            "acc": 0.8706,
+            "tnr": 0.94,
+            "tpr": 0.7714,
+            "cm": [
+              47,
+              3,
+              8,
+              27
+            ],
+            "n_test": 85,
+            "normal_share": 0.5882,
+            "test_runs": [
+              "api33_baseline_50_priority_w3_on_wm3_r2.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 10.1
+          }
+        ],
+        "2": [
+          {
+            "acc": 0.8963,
+            "tnr": 0.93,
+            "tpr": 0.8,
+            "cm": [
+              93,
+              7,
+              7,
+              28
+            ],
+            "n_test": 135,
+            "normal_share": 0.7407,
+            "test_runs": [
+              "api33_baseline_50_priority_w3_on_wm3_r1.json",
+              "api33_baseline_50_priority_w3_on_wm3_r2.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 9.3
+          },
+          {
+            "acc": 0.8593,
+            "tnr": 0.9,
+            "tpr": 0.7429,
+            "cm": [
+              90,
+              10,
+              9,
+              26
+            ],
+            "n_test": 135,
+            "normal_share": 0.7407,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r4.json",
+              "api33_baseline_50_priority_w2_on_wm2_r2.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 9.5
+          },
+          {
+            "acc": 0.9111,
+            "tnr": 0.96,
+            "tpr": 0.7714,
+            "cm": [
+              96,
+              4,
+              8,
+              27
+            ],
+            "n_test": 135,
+            "normal_share": 0.7407,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r3.json",
+              "api33_baseline_50_priority_w3_on_wm3_r1.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 10.2
+          },
+          {
+            "acc": 0.9111,
+            "tnr": 0.96,
+            "tpr": 0.7714,
+            "cm": [
+              96,
+              4,
+              8,
+              27
+            ],
+            "n_test": 135,
+            "normal_share": 0.7407,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r3.json",
+              "api33_baseline_50_priority_w2_on_wm2_r3.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 10.2
+          },
+          {
+            "acc": 0.8963,
+            "tnr": 0.93,
+            "tpr": 0.8,
+            "cm": [
+              93,
+              7,
+              7,
+              28
+            ],
+            "n_test": 135,
+            "normal_share": 0.7407,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r5.json",
+              "api33_baseline_50_priority_w2_on_wm2_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 10.8
+          },
+          {
+            "acc": 0.8963,
+            "tnr": 0.94,
+            "tpr": 0.7714,
+            "cm": [
+              94,
+              6,
+              8,
+              27
+            ],
+            "n_test": 135,
+            "normal_share": 0.7407,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r2.json",
+              "api33_baseline_50_priority_w3_on_wm3_r2.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 10.3
+          },
+          {
+            "acc": 0.8667,
+            "tnr": 0.9,
+            "tpr": 0.7714,
+            "cm": [
+              90,
+              10,
+              8,
+              27
+            ],
+            "n_test": 135,
+            "normal_share": 0.7407,
+            "test_runs": [
+              "api33_baseline_50_priority_w2_on_wm2_r2.json",
+              "api33_baseline_50_priority_w2_on_wm2_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 10.1
+          },
+          {
+            "acc": 0.8963,
+            "tnr": 0.94,
+            "tpr": 0.7714,
+            "cm": [
+              94,
+              6,
+              8,
+              27
+            ],
+            "n_test": 135,
+            "normal_share": 0.7407,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r3.json",
+              "api33_baseline_50_priority_w2_on_wm2_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 10.7
+          }
+        ],
+        "3": [
+          {
+            "acc": 0.9081,
+            "tnr": 0.9333,
+            "tpr": 0.8,
+            "cm": [
+              140,
+              10,
+              7,
+              28
+            ],
+            "n_test": 185,
+            "normal_share": 0.8108,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r5.json",
+              "api33_baseline_50_priority_w2_on_wm2_r3.json",
+              "api33_baseline_50_priority_w2_on_wm2_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 9.7
+          },
+          {
+            "acc": 0.8973,
+            "tnr": 0.9267,
+            "tpr": 0.7714,
+            "cm": [
+              139,
+              11,
+              8,
+              27
+            ],
+            "n_test": 185,
+            "normal_share": 0.8108,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r2.json",
+              "api33_baseline_50_priority_w1_on_wm1_r4.json",
+              "api33_baseline_50_priority_w2_on_wm2_r4.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 9.1
+          },
+          {
+            "acc": 0.9027,
+            "tnr": 0.94,
+            "tpr": 0.7429,
+            "cm": [
+              141,
+              9,
+              9,
+              26
+            ],
+            "n_test": 185,
+            "normal_share": 0.8108,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r1.json",
+              "api33_baseline_50_priority_w1_on_wm1_r4.json",
+              "api33_baseline_50_priority_w2_on_wm2_r1.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 9.3
+          },
+          {
+            "acc": 0.9027,
+            "tnr": 0.9267,
+            "tpr": 0.8,
+            "cm": [
+              139,
+              11,
+              7,
+              28
+            ],
+            "n_test": 185,
+            "normal_share": 0.8108,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r2.json",
+              "api33_baseline_50_priority_w1_on_wm1_r5.json",
+              "api33_baseline_50_priority_w3_on_wm3_r1.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 9.4
+          },
+          {
+            "acc": 0.8973,
+            "tnr": 0.9267,
+            "tpr": 0.7714,
+            "cm": [
+              139,
+              11,
+              8,
+              27
+            ],
+            "n_test": 185,
+            "normal_share": 0.8108,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r4.json",
+              "api33_baseline_50_priority_w2_on_wm2_r3.json",
+              "api33_baseline_50_priority_w2_on_wm2_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 9.6
+          },
+          {
+            "acc": 0.8919,
+            "tnr": 0.9133,
+            "tpr": 0.8,
+            "cm": [
+              137,
+              13,
+              7,
+              28
+            ],
+            "n_test": 185,
+            "normal_share": 0.8108,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r3.json",
+              "api33_baseline_50_priority_w2_on_wm2_r2.json",
+              "api33_baseline_50_priority_w3_on_wm3_r1.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 10.7
+          },
+          {
+            "acc": 0.9135,
+            "tnr": 0.94,
+            "tpr": 0.8,
+            "cm": [
+              141,
+              9,
+              7,
+              28
+            ],
+            "n_test": 185,
+            "normal_share": 0.8108,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r3.json",
+              "api33_baseline_50_priority_w2_on_wm2_r3.json",
+              "api33_baseline_50_priority_w3_on_wm3_r2.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 10.0
+          },
+          {
+            "acc": 0.9297,
+            "tnr": 0.9667,
+            "tpr": 0.7714,
+            "cm": [
+              145,
+              5,
+              8,
+              27
+            ],
+            "n_test": 185,
+            "normal_share": 0.8108,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r1.json",
+              "api33_baseline_50_priority_w2_on_wm2_r1.json",
+              "api33_baseline_50_priority_w2_on_wm2_r3.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 9.2
+          }
+        ]
+      },
+      "analytic": {
+        "p_normal_random": 0.7742,
+        "p_normal_group": 0.5882,
+        "acc_group_adjusted_to_random_ratio": 0.9019,
+        "acc_random_adjusted_to_group_ratio": 0.9098,
+        "delta_total_pp": 6.49,
+        "delta_ratio_effect_pp": 3.13,
+        "delta_residual_pp": 3.36
+      }
+    },
+    "three_class": {
+      "n_samples": 1185,
+      "n_normal_atoms": 600,
+      "n_normal_runs": 12,
+      "n_mal_runs": 15,
+      "normal_run_families": [
+        "api33_baseline_50_priority_w1(W=1)",
+        "api33_baseline_50_priority_w2(W=2)",
+        "api33_baseline_50_priority_w3(W=3)"
+      ],
+      "random_8_2": {
+        "acc": 0.789,
+        "cm": [
+          95,
+          25,
+          25,
+          92
+        ],
+        "n_test": 237,
+        "normal_share": 0.5063,
+        "tpr": 0.7863,
+        "tnr": 0.7917,
+        "precision": 0.7863,
+        "recall": 0.7863
+      },
+      "group_k1_original": {
+        "acc": 0.7545,
+        "tpr": 0.7179,
+        "tnr": 0.84,
+        "cm": [
+          42,
+          8,
+          33,
+          84
+        ],
+        "n_test": 167,
+        "normal_share": 0.2994,
+        "test_runs": [
+          "api33_baseline_50_priority_w3_on_wm3_r2.json",
+          "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+          "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+          "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+        ]
+      },
+      "group_by_k": {
+        "1": {
+          "n_draw": 12,
+          "acc_mean": 0.7415,
+          "acc_sd": 0.0204,
+          "acc_min": 0.6946,
+          "acc_max": 0.7725,
+          "tpr_mean": 0.7165,
+          "tnr_mean": 0.8,
+          "normal_share": 0.2994
+        },
+        "2": {
+          "n_draw": 8,
+          "acc_mean": 0.7627,
+          "acc_sd": 0.0197,
+          "acc_min": 0.7235,
+          "acc_max": 0.7834,
+          "tpr_mean": 0.7414,
+          "tnr_mean": 0.7875,
+          "normal_share": 0.4608
+        },
+        "3": {
+          "n_draw": 8,
+          "acc_mean": 0.7678,
+          "acc_sd": 0.0205,
+          "acc_min": 0.7303,
+          "acc_max": 0.7978,
+          "tpr_mean": 0.7778,
+          "tnr_mean": 0.76,
+          "normal_share": 0.5618
+        }
+      },
+      "group_rows": {
+        "1": [
+          {
+            "acc": 0.7725,
+            "tnr": 0.9,
+            "tpr": 0.7179,
+            "cm": [
+              45,
+              5,
+              33,
+              84
+            ],
+            "n_test": 167,
+            "normal_share": 0.2994,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r1.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 19.1
+          },
+          {
+            "acc": 0.7425,
+            "tnr": 0.74,
+            "tpr": 0.7436,
+            "cm": [
+              37,
+              13,
+              30,
+              87
+            ],
+            "n_test": 167,
+            "normal_share": 0.2994,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r2.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 19.5
+          },
+          {
+            "acc": 0.7186,
+            "tnr": 0.76,
+            "tpr": 0.7009,
+            "cm": [
+              38,
+              12,
+              35,
+              82
+            ],
+            "n_test": 167,
+            "normal_share": 0.2994,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r3.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 19.2
+          },
+          {
+            "acc": 0.6946,
+            "tnr": 0.64,
+            "tpr": 0.7179,
+            "cm": [
+              32,
+              18,
+              33,
+              84
+            ],
+            "n_test": 167,
+            "normal_share": 0.2994,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r4.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 18.4
+          },
+          {
+            "acc": 0.7545,
+            "tnr": 0.82,
+            "tpr": 0.7265,
+            "cm": [
+              41,
+              9,
+              32,
+              85
+            ],
+            "n_test": 167,
+            "normal_share": 0.2994,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r5.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 18.0
+          },
+          {
+            "acc": 0.7545,
+            "tnr": 0.86,
+            "tpr": 0.7094,
+            "cm": [
+              43,
+              7,
+              34,
+              83
+            ],
+            "n_test": 167,
+            "normal_share": 0.2994,
+            "test_runs": [
+              "api33_baseline_50_priority_w2_on_wm2_r1.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 18.6
+          },
+          {
+            "acc": 0.7246,
+            "tnr": 0.78,
+            "tpr": 0.7009,
+            "cm": [
+              39,
+              11,
+              35,
+              82
+            ],
+            "n_test": 167,
+            "normal_share": 0.2994,
+            "test_runs": [
+              "api33_baseline_50_priority_w2_on_wm2_r2.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 18.9
+          },
+          {
+            "acc": 0.7485,
+            "tnr": 0.86,
+            "tpr": 0.7009,
+            "cm": [
+              43,
+              7,
+              35,
+              82
+            ],
+            "n_test": 167,
+            "normal_share": 0.2994,
+            "test_runs": [
+              "api33_baseline_50_priority_w2_on_wm2_r3.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 18.5
+          },
+          {
+            "acc": 0.7425,
+            "tnr": 0.78,
+            "tpr": 0.7265,
+            "cm": [
+              39,
+              11,
+              32,
+              85
+            ],
+            "n_test": 167,
+            "normal_share": 0.2994,
+            "test_runs": [
+              "api33_baseline_50_priority_w2_on_wm2_r4.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 18.9
+          },
+          {
+            "acc": 0.7485,
+            "tnr": 0.84,
+            "tpr": 0.7094,
+            "cm": [
+              42,
+              8,
+              34,
+              83
+            ],
+            "n_test": 167,
+            "normal_share": 0.2994,
+            "test_runs": [
+              "api33_baseline_50_priority_w2_on_wm2_r5.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 18.0
+          },
+          {
+            "acc": 0.7425,
+            "tnr": 0.78,
+            "tpr": 0.7265,
+            "cm": [
+              39,
+              11,
+              32,
+              85
+            ],
+            "n_test": 167,
+            "normal_share": 0.2994,
+            "test_runs": [
+              "api33_baseline_50_priority_w3_on_wm3_r1.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 19.5
+          },
+          {
+            "acc": 0.7545,
+            "tnr": 0.84,
+            "tpr": 0.7179,
+            "cm": [
+              42,
+              8,
+              33,
+              84
+            ],
+            "n_test": 167,
+            "normal_share": 0.2994,
+            "test_runs": [
+              "api33_baseline_50_priority_w3_on_wm3_r2.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 18.3
+          }
+        ],
+        "2": [
+          {
+            "acc": 0.7696,
+            "tnr": 0.79,
+            "tpr": 0.7521,
+            "cm": [
+              79,
+              21,
+              29,
+              88
+            ],
+            "n_test": 217,
+            "normal_share": 0.4608,
+            "test_runs": [
+              "api33_baseline_50_priority_w3_on_wm3_r1.json",
+              "api33_baseline_50_priority_w3_on_wm3_r2.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 18.6
+          },
+          {
+            "acc": 0.7235,
+            "tnr": 0.72,
+            "tpr": 0.7265,
+            "cm": [
+              72,
+              28,
+              32,
+              85
+            ],
+            "n_test": 217,
+            "normal_share": 0.4608,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r4.json",
+              "api33_baseline_50_priority_w2_on_wm2_r2.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 18.1
+          },
+          {
+            "acc": 0.7604,
+            "tnr": 0.79,
+            "tpr": 0.735,
+            "cm": [
+              79,
+              21,
+              31,
+              86
+            ],
+            "n_test": 217,
+            "normal_share": 0.4608,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r3.json",
+              "api33_baseline_50_priority_w3_on_wm3_r1.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 19.3
+          },
+          {
+            "acc": 0.7834,
+            "tnr": 0.82,
+            "tpr": 0.7521,
+            "cm": [
+              82,
+              18,
+              29,
+              88
+            ],
+            "n_test": 217,
+            "normal_share": 0.4608,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r3.json",
+              "api33_baseline_50_priority_w2_on_wm2_r3.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 18.1
+          },
+          {
+            "acc": 0.7788,
+            "tnr": 0.81,
+            "tpr": 0.7521,
+            "cm": [
+              81,
+              19,
+              29,
+              88
+            ],
+            "n_test": 217,
+            "normal_share": 0.4608,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r5.json",
+              "api33_baseline_50_priority_w2_on_wm2_r5.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 21.1
+          },
+          {
+            "acc": 0.7512,
+            "tnr": 0.76,
+            "tpr": 0.7436,
+            "cm": [
+              76,
+              24,
+              30,
+              87
+            ],
+            "n_test": 217,
+            "normal_share": 0.4608,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r2.json",
+              "api33_baseline_50_priority_w3_on_wm3_r2.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 17.6
+          },
+          {
+            "acc": 0.7558,
+            "tnr": 0.8,
+            "tpr": 0.7179,
+            "cm": [
+              80,
+              20,
+              33,
+              84
+            ],
+            "n_test": 217,
+            "normal_share": 0.4608,
+            "test_runs": [
+              "api33_baseline_50_priority_w2_on_wm2_r2.json",
+              "api33_baseline_50_priority_w2_on_wm2_r5.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 17.3
+          },
+          {
+            "acc": 0.7788,
+            "tnr": 0.81,
+            "tpr": 0.7521,
+            "cm": [
+              81,
+              19,
+              29,
+              88
+            ],
+            "n_test": 217,
+            "normal_share": 0.4608,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r3.json",
+              "api33_baseline_50_priority_w2_on_wm2_r5.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 17.4
+          }
+        ],
+        "3": [
+          {
+            "acc": 0.7603,
+            "tnr": 0.7467,
+            "tpr": 0.7778,
+            "cm": [
+              112,
+              38,
+              26,
+              91
+            ],
+            "n_test": 267,
+            "normal_share": 0.5618,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r5.json",
+              "api33_baseline_50_priority_w2_on_wm2_r3.json",
+              "api33_baseline_50_priority_w2_on_wm2_r5.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 15.8
+          },
+          {
+            "acc": 0.7303,
+            "tnr": 0.68,
+            "tpr": 0.7949,
+            "cm": [
+              102,
+              48,
+              24,
+              93
+            ],
+            "n_test": 267,
+            "normal_share": 0.5618,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r2.json",
+              "api33_baseline_50_priority_w1_on_wm1_r4.json",
+              "api33_baseline_50_priority_w2_on_wm2_r4.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 15.9
+          },
+          {
+            "acc": 0.779,
+            "tnr": 0.7733,
+            "tpr": 0.7863,
+            "cm": [
+              116,
+              34,
+              25,
+              92
+            ],
+            "n_test": 267,
+            "normal_share": 0.5618,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r1.json",
+              "api33_baseline_50_priority_w1_on_wm1_r4.json",
+              "api33_baseline_50_priority_w2_on_wm2_r1.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 17.3
+          },
+          {
+            "acc": 0.7715,
+            "tnr": 0.7533,
+            "tpr": 0.7949,
+            "cm": [
+              113,
+              37,
+              24,
+              93
+            ],
+            "n_test": 267,
+            "normal_share": 0.5618,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r2.json",
+              "api33_baseline_50_priority_w1_on_wm1_r5.json",
+              "api33_baseline_50_priority_w3_on_wm3_r1.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 16.1
+          },
+          {
+            "acc": 0.7528,
+            "tnr": 0.7467,
+            "tpr": 0.7607,
+            "cm": [
+              112,
+              38,
+              28,
+              89
+            ],
+            "n_test": 267,
+            "normal_share": 0.5618,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r4.json",
+              "api33_baseline_50_priority_w2_on_wm2_r3.json",
+              "api33_baseline_50_priority_w2_on_wm2_r5.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 16.0
+          },
+          {
+            "acc": 0.7678,
+            "tnr": 0.7533,
+            "tpr": 0.7863,
+            "cm": [
+              113,
+              37,
+              25,
+              92
+            ],
+            "n_test": 267,
+            "normal_share": 0.5618,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r3.json",
+              "api33_baseline_50_priority_w2_on_wm2_r2.json",
+              "api33_baseline_50_priority_w3_on_wm3_r1.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 17.1
+          },
+          {
+            "acc": 0.7828,
+            "tnr": 0.8067,
+            "tpr": 0.7521,
+            "cm": [
+              121,
+              29,
+              29,
+              88
+            ],
+            "n_test": 267,
+            "normal_share": 0.5618,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r3.json",
+              "api33_baseline_50_priority_w2_on_wm2_r3.json",
+              "api33_baseline_50_priority_w3_on_wm3_r2.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 16.6
+          },
+          {
+            "acc": 0.7978,
+            "tnr": 0.82,
+            "tpr": 0.7692,
+            "cm": [
+              123,
+              27,
+              27,
+              90
+            ],
+            "n_test": 267,
+            "normal_share": 0.5618,
+            "test_runs": [
+              "api33_baseline_50_priority_w1_on_wm1_r1.json",
+              "api33_baseline_50_priority_w2_on_wm2_r1.json",
+              "api33_baseline_50_priority_w2_on_wm2_r3.json",
+              "api33_malicious_phishing_priority_w1_on_malicious_phishing_r5.json",
+              "api33_malicious_privacy_priority_w1_on_malicious_privacy_r5.json",
+              "api33_malicious_ransomware_priority_w1_on_malicious_ransomware_r5.json"
+            ],
+            "fit_s": 16.2
+          }
+        ]
+      },
+      "analytic": {
+        "p_normal_random": 0.5063,
+        "p_normal_group": 0.2994,
+        "acc_group_adjusted_to_random_ratio": 0.7797,
+        "acc_random_adjusted_to_group_ratio": 0.7879,
+        "delta_total_pp": 3.45,
+        "delta_ratio_effect_pp": 2.52,
+        "delta_residual_pp": 0.93
+      }
+    }
+  }
+}
