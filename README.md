@@ -32,15 +32,12 @@ scripts/         分析脚本（论文口径只用 calc_timing_v2.py）
 ```bash
 # 1. 建七套硬件参数一致的 AVD（一次性）
 bash experiments/paper/make_avds.sh
-
 # 2. 启动单版本模拟器并等待开机完成
 emulator -avd rev_api33 -no-snapshot -no-audio -no-boot-anim &
 adb wait-for-device && adb shell getprop sys.boot_completed   # 需输出 1
-
 # 3. 跑 50 步基准场景（W=6，论文主配置）
 python experiments/paper/run_parallel.py config/scenarios/baseline_50.yaml \
   --api 33 --scheduler priority --max-concurrency 6 --atomic-mode dag
-
 # 4. 四类故障注入（API 35、W=1、baseline_50，各 20 次；表9 口径）
 #    脚本会按 --device 显式绑定目标设备；多设备环境下 run_parallel.py 也要求 --serial
 python experiments/paper/fault_inject.py --fault adb_disconnect --repeat 20 --device emulator-5554 --api 35 --w 1 --scenario baseline_50 --out output/paper/table8_fault_adb_saf_pool/adb_disconnect
@@ -68,6 +65,8 @@ W 参数敏感性实验（4.3.1 与图3）表明：
 - 每组重复 5 次，前两轮为冷启动预热；
 - 表4 取后三轮中位数；图3、表6、表7 取 5 轮均值±样本标准差；表6 ④组为 20 轮合并；
 - 表3 合计为“ADB 传输开销＋系统服务响应＋读取窗长”三项之和，内核噪声单列不参与占比；
+- 表5 四格数值为 6 条标准痕迹中可检索到的条数，API 33 首轮因命中 2026-11-16 旧残留作废，一律以 `retest_api33/` 的重跑为准；
+- 表6 注的同会话 2×2 补测另立口径：每组剔除各批 `r1` 预热轮，W=1 FIFO 以先后两批合并（n=10），其余三组取第二批 5 轮（n=5）；该组与表内四组分属两次会话，绝对值相差约 34%，只用于比值分解；
 - 全部耗时走 `run_parallel.py`；`W=1` 指并发上限 1，与旧串行入口 `run_real_device.py` 的输出不可混算。
 
 ## 数据与校验
@@ -76,10 +75,10 @@ W 参数敏感性实验（4.3.1 与图3）表明：
 
 ```bash
 python experiments/paper/verify_results.py --dir output/paper/<批次目录>   # 批次完整性
-python experiments/paper/verify_paper_claims.py                              # 论文数字一致性
+python experiments/paper/verify_paper_claims.py --repo                      # 论文数字一致性
 ```
 
-第二条命令输出逐项 PASS/FAIL，退出码 0 表示正文数字与仓库数据完全一致。
+第二条命令的 `--repo` 表示四组第三轮证据就在本仓库 `output/paper` 下（表5 四格矩阵与 API 33 重跑、表6 注的 2×2 补测、4.3.7 分组复算、4.3.6 标注偏差），脚本按目录布局自行映射。输出逐项 PASS/FAIL，退出码 0 表示正文数字与仓库数据完全一致；不加 `--repo` 时表5 与 4.3.7 两段会因找不到批次目录而提示 MISSING（缺省路径指向采集侧归档），此时判定不代表全量覆盖。
 
 ## 引用
 
