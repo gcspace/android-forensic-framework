@@ -1,0 +1,3 @@
+实测目标设备: emulator-5554
+saved: /home/gc/r3_out/r3_e1_api33_20261230_2346/runs/api33_baseline_50_priority_w1_on_e1b_on.json
+nodes=50 time=8.47s peak_overlap=1 success_rate=1.000

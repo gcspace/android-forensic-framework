@@ -1,0 +1,24 @@
+{
+  "api": 30,
+  "branch": "scoped_enforced",
+  "adapter": "off",
+  "policy_target": "/sdcard",
+  "expected": 6,
+  "found": 0,
+  "missing": [
+    "/sdcard/test1.txt",
+    "/sdcard/test2_copy.txt",
+    "/sdcard/test3.txt",
+    "/sdcard/test3_copy.txt",
+    "/sdcard/test5.txt",
+    "/sdcard/test6.txt"
+  ],
+  "deleted_in_scenario": 3,
+  "loss_rate": 1.0,
+  "files_deleted_in_scenario": [
+    "/sdcard/test1_copy.txt",
+    "/sdcard/test2.txt",
+    "/sdcard/test4.txt"
+  ],
+  "timestamp": "2026-12-30T23:32:42.200108"
+}

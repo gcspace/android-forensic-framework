@@ -1,0 +1,6 @@
+-rw-rw---- 1 u0_a170 media_rw 14 2026-12-30 23:45 /sdcard/DCIM/test1.txt
+-rw-rw---- 1 u0_a170 media_rw 14 2026-12-30 23:45 /sdcard/DCIM/test2_copy.txt
+-rw-rw---- 1 u0_a170 media_rw 14 2026-12-30 23:45 /sdcard/DCIM/test3.txt
+-rw-rw---- 1 u0_a170 media_rw 14 2026-12-30 23:45 /sdcard/DCIM/test3_copy.txt
+-rw-rw---- 1 u0_a170 media_rw 14 2026-12-30 23:45 /sdcard/DCIM/test5.txt
+-rw-rw---- 1 u0_a170 media_rw 14 2026-12-30 23:45 /sdcard/DCIM/test6.txt

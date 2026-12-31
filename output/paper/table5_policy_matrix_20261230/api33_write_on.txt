@@ -1,0 +1,6 @@
+-rw-rw---- 1 u0_a173 media_rw 14 2026-12-30 23:38 /sdcard/Pictures/test1.txt
+-rw-rw---- 1 u0_a173 media_rw 14 2026-12-30 23:38 /sdcard/Pictures/test2_copy.txt
+-rw-rw---- 1 u0_a173 media_rw 14 2026-12-30 23:38 /sdcard/Pictures/test3.txt
+-rw-rw---- 1 u0_a173 media_rw 14 2026-12-30 23:38 /sdcard/Pictures/test3_copy.txt
+-rw-rw---- 1 u0_a173 media_rw 14 2026-12-30 23:38 /sdcard/Pictures/test5.txt
+-rw-rw---- 1 u0_a173 media_rw 14 2026-12-30 23:38 /sdcard/Pictures/test6.txt

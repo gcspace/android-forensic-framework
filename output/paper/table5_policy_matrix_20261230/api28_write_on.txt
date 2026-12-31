@@ -1,0 +1,6 @@
+-rw-rw---- 1 root sdcard_rw 14 2026-12-30 23:28 /sdcard/test1.txt
+-rw-rw---- 1 root sdcard_rw 14 2026-12-30 23:28 /sdcard/test2_copy.txt
+-rw-rw---- 1 root sdcard_rw 14 2026-12-30 23:28 /sdcard/test3.txt
+-rw-rw---- 1 root sdcard_rw 14 2026-12-30 23:28 /sdcard/test3_copy.txt
+-rw-rw---- 1 root sdcard_rw 14 2026-12-30 23:28 /sdcard/test5.txt
+-rw-rw---- 1 root sdcard_rw 14 2026-12-30 23:28 /sdcard/test6.txt

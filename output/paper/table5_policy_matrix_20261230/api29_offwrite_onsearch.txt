@@ -1,0 +1,2 @@
+trace_audit api=29 adapter=on target=/sdcard/Download expected=6 found=0 loss=1.000
+saved: /home/gc/r3_out/r3_e1_20261230_2326/audit/trace_api29_on.json

@@ -1,0 +1,2 @@
+trace_audit api=33 adapter=off target=/sdcard expected=6 found=2 loss=0.667
+saved: /home/gc/r3_out/r3_e1_20261230_2326/audit/trace_api33_off.json

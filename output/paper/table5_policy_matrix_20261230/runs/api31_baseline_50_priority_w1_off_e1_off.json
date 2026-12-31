@@ -1,0 +1,473 @@
+{
+  "api": 31,
+  "scenario": "baseline_50.yaml",
+  "scheduler": "priority",
+  "max_concurrency": 1,
+  "engine": "parallel-threads",
+  "atomic_mode": "dag",
+  "policy_branch": "scoped_enforced",
+  "policy_target": "/sdcard",
+  "adapter": "off",
+  "serial": "emulator-5554",
+  "total_nodes": 50,
+  "total_layers": null,
+  "total_time": 11.022,
+  "atom_time_sum": 10.988,
+  "peak_overlap": 1,
+  "success_atoms": 50,
+  "success_rate": 1.0,
+  "mem_peak_mb": null,
+  "timestamp": "2026-12-30T23:34:24.855209",
+  "atoms": [
+    {
+      "id": "click_1",
+      "op_type": "UI_CLICK",
+      "success": true,
+      "duration_ms": 24.891404000110924,
+      "timestamp_start": 4755805.831808,
+      "timestamp_end": 4755830.723212,
+      "error": null
+    },
+    {
+      "id": "click_2",
+      "op_type": "UI_CLICK",
+      "success": true,
+      "duration_ms": 23.63645000010729,
+      "timestamp_start": 4755831.013313,
+      "timestamp_end": 4755854.649763,
+      "error": null
+    },
+    {
+      "id": "click_3",
+      "op_type": "UI_CLICK",
+      "success": true,
+      "duration_ms": 1412.1573120001704,
+      "timestamp_start": 4755854.963797,
+      "timestamp_end": 4757267.121109,
+      "error": null
+    },
+    {
+      "id": "click_4",
+      "op_type": "UI_CLICK",
+      "success": true,
+      "duration_ms": 388.91328800003976,
+      "timestamp_start": 4757267.441361,
+      "timestamp_end": 4757656.354649,
+      "error": null
+    },
+    {
+      "id": "click_5",
+      "op_type": "UI_CLICK",
+      "success": true,
+      "duration_ms": 92.85654700081795,
+      "timestamp_start": 4757656.693862,
+      "timestamp_end": 4757749.550409,
+      "error": null
+    },
+    {
+      "id": "click_6",
+      "op_type": "UI_CLICK",
+      "success": true,
+      "duration_ms": 85.47483300045133,
+      "timestamp_start": 4757749.888188,
+      "timestamp_end": 4757835.363021,
+      "error": null
+    },
+    {
+      "id": "click_7",
+      "op_type": "UI_CLICK",
+      "success": true,
+      "duration_ms": 52.842950999736786,
+      "timestamp_start": 4757835.65539,
+      "timestamp_end": 4757888.498341,
+      "error": null
+    },
+    {
+      "id": "click_10",
+      "op_type": "UI_CLICK",
+      "success": true,
+      "duration_ms": 28.151899000629783,
+      "timestamp_start": 4757888.780393,
+      "timestamp_end": 4757916.932292,
+      "error": null
+    },
+    {
+      "id": "swipe_1",
+      "op_type": "UI_SWIPE",
+      "success": true,
+      "duration_ms": 398.53964100033045,
+      "timestamp_start": 4757917.18052,
+      "timestamp_end": 4758315.720161,
+      "error": null
+    },
+    {
+      "id": "swipe_2",
+      "op_type": "UI_SWIPE",
+      "success": true,
+      "duration_ms": 620.356277000159,
+      "timestamp_start": 4758322.238019,
+      "timestamp_end": 4758942.594296,
+      "error": null
+    },
+    {
+      "id": "swipe_3",
+      "op_type": "UI_SWIPE",
+      "success": true,
+      "duration_ms": 596.2405920000747,
+      "timestamp_start": 4758943.013602,
+      "timestamp_end": 4759539.254194,
+      "error": null
+    },
+    {
+      "id": "swipe_4",
+      "op_type": "UI_SWIPE",
+      "success": true,
+      "duration_ms": 587.6824860004708,
+      "timestamp_start": 4759539.551305,
+      "timestamp_end": 4760127.233791,
+      "error": null
+    },
+    {
+      "id": "swipe_5",
+      "op_type": "UI_SWIPE",
+      "success": true,
+      "duration_ms": 585.5120719997212,
+      "timestamp_start": 4760127.563425,
+      "timestamp_end": 4760713.075497,
+      "error": null
+    },
+    {
+      "id": "swipe_6",
+      "op_type": "UI_SWIPE",
+      "success": true,
+      "duration_ms": 702.7323869997635,
+      "timestamp_start": 4760713.450462,
+      "timestamp_end": 4761416.182849,
+      "error": null
+    },
+    {
+      "id": "input_1",
+      "op_type": "UI_INPUT",
+      "success": true,
+      "duration_ms": 328.04970300011337,
+      "timestamp_start": 4761416.50357,
+      "timestamp_end": 4761744.553273,
+      "error": null
+    },
+    {
+      "id": "input_2",
+      "op_type": "UI_INPUT",
+      "success": true,
+      "duration_ms": 47.717586000449955,
+      "timestamp_start": 4761744.842239,
+      "timestamp_end": 4761792.559825,
+      "error": null
+    },
+    {
+      "id": "input_3",
+      "op_type": "UI_INPUT",
+      "success": true,
+      "duration_ms": 35.046062000095844,
+      "timestamp_start": 4761792.945644,
+      "timestamp_end": 4761827.991706,
+      "error": null
+    },
+    {
+      "id": "input_4",
+      "op_type": "UI_INPUT",
+      "success": true,
+      "duration_ms": 27.274279999546707,
+      "timestamp_start": 4761828.271114,
+      "timestamp_end": 4761855.545394,
+      "error": null
+    },
+    {
+      "id": "input_5",
+      "op_type": "UI_INPUT",
+      "success": true,
+      "duration_ms": 25.55300100054592,
+      "timestamp_start": 4761855.905932,
+      "timestamp_end": 4761881.458933,
+      "error": null
+    },
+    {
+      "id": "input_6",
+      "op_type": "UI_INPUT",
+      "success": true,
+      "duration_ms": 29.802636000327766,
+      "timestamp_start": 4761881.714763,
+      "timestamp_end": 4761911.517399,
+      "error": null
+    },
+    {
+      "id": "input_7",
+      "op_type": "UI_INPUT",
+      "success": true,
+      "duration_ms": 26.78539100009948,
+      "timestamp_start": 4761911.749237,
+      "timestamp_end": 4761938.534628,
+      "error": null
+    },
+    {
+      "id": "input_8",
+      "op_type": "UI_INPUT",
+      "success": true,
+      "duration_ms": 25.90379699971527,
+      "timestamp_start": 4761938.780526,
+      "timestamp_end": 4761964.684323,
+      "error": null
+    },
+    {
+      "id": "click_11",
+      "op_type": "UI_CLICK",
+      "success": true,
+      "duration_ms": 23.88504800014198,
+      "timestamp_start": 4761964.973315,
+      "timestamp_end": 4761988.858363,
+      "error": null
+    },
+    {
+      "id": "click_12",
+      "op_type": "UI_CLICK",
+      "success": true,
+      "duration_ms": 24.573300999589264,
+      "timestamp_start": 4761989.147168,
+      "timestamp_end": 4762013.720469,
+      "error": null
+    },
+    {
+      "id": "click_13",
+      "op_type": "UI_CLICK",
+      "success": true,
+      "duration_ms": 229.80617100000381,
+      "timestamp_start": 4762014.04746,
+      "timestamp_end": 4762243.853631,
+      "error": null
+    },
+    {
+      "id": "click_14",
+      "op_type": "UI_CLICK",
+      "success": true,
+      "duration_ms": 233.7541290000081,
+      "timestamp_start": 4762246.666194,
+      "timestamp_end": 4762480.420323,
+      "error": null
+    },
+    {
+      "id": "click_15",
+      "op_type": "UI_CLICK",
+      "success": true,
+      "duration_ms": 133.75924399960786,
+      "timestamp_start": 4762480.779941,
+      "timestamp_end": 4762614.539185,
+      "error": null
+    },
+    {
+      "id": "click_16",
+      "op_type": "UI_CLICK",
+      "success": true,
+      "duration_ms": 69.4826099993661,
+      "timestamp_start": 4762614.811692,
+      "timestamp_end": 4762684.294302,
+      "error": null
+    },
+    {
+      "id": "file_create_1",
+      "op_type": "FILE_CREATE",
+      "success": true,
+      "duration_ms": 1146.2227659998462,
+      "timestamp_start": 4762684.704166,
+      "timestamp_end": 4763830.926932,
+      "error": null
+    },
+    {
+      "id": "file_create_2",
+      "op_type": "FILE_CREATE",
+      "success": true,
+      "duration_ms": 36.004978999495506,
+      "timestamp_start": 4763831.272932,
+      "timestamp_end": 4763867.277911,
+      "error": null
+    },
+    {
+      "id": "file_create_3",
+      "op_type": "FILE_CREATE",
+      "success": true,
+      "duration_ms": 29.664460999891162,
+      "timestamp_start": 4763867.601253,
+      "timestamp_end": 4763897.265714,
+      "error": null
+    },
+    {
+      "id": "file_copy_1",
+      "op_type": "FILE_COPY",
+      "success": true,
+      "duration_ms": 35.610507999546826,
+      "timestamp_start": 4763897.54934,
+      "timestamp_end": 4763933.159848,
+      "error": null
+    },
+    {
+      "id": "file_copy_2",
+      "op_type": "FILE_COPY",
+      "success": true,
+      "duration_ms": 35.4371109995991,
+      "timestamp_start": 4763933.391625,
+      "timestamp_end": 4763968.828736,
+      "error": null
+    },
+    {
+      "id": "file_create_4",
+      "op_type": "FILE_CREATE",
+      "success": true,
+      "duration_ms": 52.7953180000186,
+      "timestamp_start": 4763969.177811,
+      "timestamp_end": 4764021.973129,
+      "error": null
+    },
+    {
+      "id": "file_create_5",
+      "op_type": "FILE_CREATE",
+      "success": true,
+      "duration_ms": 62.272349999286234,
+      "timestamp_start": 4764022.270166,
+      "timestamp_end": 4764084.542516,
+      "error": null
+    },
+    {
+      "id": "file_copy_3",
+      "op_type": "FILE_COPY",
+      "success": true,
+      "duration_ms": 60.21302399970591,
+      "timestamp_start": 4764084.85445,
+      "timestamp_end": 4764145.067474,
+      "error": null
+    },
+    {
+      "id": "file_create_6",
+      "op_type": "FILE_CREATE",
+      "success": true,
+      "duration_ms": 28.033369000069797,
+      "timestamp_start": 4764145.382833,
+      "timestamp_end": 4764173.416202,
+      "error": null
+    },
+    {
+      "id": "file_delete_1",
+      "op_type": "FILE_DELETE",
+      "success": true,
+      "duration_ms": 17.392808999866247,
+      "timestamp_start": 4764173.658228,
+      "timestamp_end": 4764191.051037,
+      "error": null
+    },
+    {
+      "id": "file_delete_2",
+      "op_type": "FILE_DELETE",
+      "success": true,
+      "duration_ms": 23.96065300051123,
+      "timestamp_start": 4764191.307812,
+      "timestamp_end": 4764215.268465,
+      "error": null
+    },
+    {
+      "id": "file_delete_3",
+      "op_type": "FILE_DELETE",
+      "success": true,
+      "duration_ms": 25.70328400004655,
+      "timestamp_start": 4764215.56691,
+      "timestamp_end": 4764241.270194,
+      "error": null
+    },
+    {
+      "id": "app_start_1",
+      "op_type": "APP_START",
+      "success": true,
+      "duration_ms": 670.0771530000493,
+      "timestamp_start": 4764241.531361,
+      "timestamp_end": 4764911.608514,
+      "error": null
+    },
+    {
+      "id": "app_stop_1",
+      "op_type": "APP_STOP",
+      "success": true,
+      "duration_ms": 99.70016499981284,
+      "timestamp_start": 4764912.126597,
+      "timestamp_end": 4765011.826762,
+      "error": null
+    },
+    {
+      "id": "app_start_2",
+      "op_type": "APP_START",
+      "success": true,
+      "duration_ms": 414.71855099964887,
+      "timestamp_start": 4765015.807964,
+      "timestamp_end": 4765430.526515,
+      "error": null
+    },
+    {
+      "id": "app_stop_2",
+      "op_type": "APP_STOP",
+      "success": true,
+      "duration_ms": 83.33935100026429,
+      "timestamp_start": 4765430.773976,
+      "timestamp_end": 4765514.113327,
+      "error": null
+    },
+    {
+      "id": "app_start_3",
+      "op_type": "APP_START",
+      "success": true,
+      "duration_ms": 492.6873709997162,
+      "timestamp_start": 4765514.407239,
+      "timestamp_end": 4766007.09461,
+      "error": null
+    },
+    {
+      "id": "app_stop_3",
+      "op_type": "APP_STOP",
+      "success": true,
+      "duration_ms": 78.98988199979067,
+      "timestamp_start": 4766007.395792,
+      "timestamp_end": 4766086.385674,
+      "error": null
+    },
+    {
+      "id": "app_start_4",
+      "op_type": "APP_START",
+      "success": true,
+      "duration_ms": 340.813450999558,
+      "timestamp_start": 4766086.657265,
+      "timestamp_end": 4766427.470716,
+      "error": null
+    },
+    {
+      "id": "click_8",
+      "op_type": "UI_CLICK",
+      "success": true,
+      "duration_ms": 71.24181399960071,
+      "timestamp_start": 4766427.747336,
+      "timestamp_end": 4766498.98915,
+      "error": null
+    },
+    {
+      "id": "click_9",
+      "op_type": "UI_CLICK",
+      "success": true,
+      "duration_ms": 89.109115999192,
+      "timestamp_start": 4766499.353985,
+      "timestamp_end": 4766588.463101,
+      "error": null
+    },
+    {
+      "id": "app_stop_4",
+      "op_type": "APP_STOP",
+      "success": true,
+      "duration_ms": 232.2014359999448,
+      "timestamp_start": 4766593.286943,
+      "timestamp_end": 4766825.488379,
+      "error": null
+    }
+  ]
+}

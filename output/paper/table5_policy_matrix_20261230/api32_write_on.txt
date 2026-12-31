@@ -1,0 +1,6 @@
+-rw-rw-rw- 1 shell shell 14 2026-12-30 23:36 /data/local/tmp/test1.txt
+-rw-rw-rw- 1 shell shell 14 2026-12-30 23:36 /data/local/tmp/test2_copy.txt
+-rw-rw-rw- 1 shell shell 14 2026-12-30 23:36 /data/local/tmp/test3.txt
+-rw-rw-rw- 1 shell shell 14 2026-12-30 23:36 /data/local/tmp/test3_copy.txt
+-rw-rw-rw- 1 shell shell 14 2026-12-30 23:36 /data/local/tmp/test5.txt
+-rw-rw-rw- 1 shell shell 14 2026-12-30 23:36 /data/local/tmp/test6.txt

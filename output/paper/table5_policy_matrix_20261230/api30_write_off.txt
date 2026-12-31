@@ -1,0 +1,6 @@
+-rw------- 1 u0_a162 u0_a162 14 2026-12-30 23:32 /sdcard/test1.txt
+-rw------- 1 u0_a162 u0_a162 14 2026-12-30 23:32 /sdcard/test2_copy.txt
+-rw------- 1 u0_a162 u0_a162 14 2026-12-30 23:32 /sdcard/test3.txt
+-rw------- 1 u0_a162 u0_a162 14 2026-12-30 23:32 /sdcard/test3_copy.txt
+-rw------- 1 u0_a162 u0_a162 14 2026-12-30 23:32 /sdcard/test5.txt
+-rw------- 1 u0_a162 u0_a162 14 2026-12-30 23:32 /sdcard/test6.txt
