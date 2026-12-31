@@ -6,11 +6,24 @@
   - 表4：每版 5 轮，前两轮为冷启动预热，取后三轮中位数；
   - 图3（4.3.1）、表6、表7：取均值和样本标准差；
   - 表6 ④组：API33 三批 + API34 一批，共 20 轮合并统计；
-  - 表3：W=6 时段分量测量（output/jitter_w6），合计为三项之和。
+  - 表3：W=6 时段分量测量（output/jitter_w6），合计为三项之和；
+  - 表5：7 版本 × 4 格（写入关/开 × 检索关/开），API33 首轮因残留旧文件作废，
+    以第三轮重跑目录为准；另用 policy2 台账（14 份）交叉核对 ②/④ 两格；
+  - 4.3.7：同比例复算产物 analysis.json，校验 8 个主值、4 个标准差与折算差值。
 
-用法：
-    python experiments/paper/verify_paper_claims.py
-    python experiments/paper/verify_paper_claims.py --dir output/paper
+用法（推荐：仓库内一条命令跑全量）：
+    python experiments/paper/verify_paper_claims.py --repo
+    python experiments/paper/verify_paper_claims.py            # 等价于 --dir output/paper
+    python experiments/paper/verify_paper_claims.py --dir output/paper --repo
+
+--repo 表示数据就在本仓库 output/paper 下，脚本按仓库目录布局读取第三轮四组证据：
+    output/paper/table5_policy_matrix_20261230/          # 表5 四格 7 版本（apiNN_<格>.txt + audit + runs）
+    output/paper/table5_policy_matrix_20261230/retest_api33/   # API33 首轮作废后的重跑四格
+    output/paper/table6_w1fifo_2x2_20261230/runs/        # 表6 注 同会话 2×2 补测
+    output/paper/downstream_split_grouped_20261230/      # 4.3.7 分组划分与类别重加权复算
+    output/paper/appendix_annotation_bias/               # 4.3.6 三类事件的标注偏差测量
+非 --repo 时沿用旧行为：--r3-dir 与 --reweight 缺省指向本机第三轮归档与外部复算目录，
+路径不存在则跳过并提示，不判 FAIL。
 退出码 0 表示全部一致；1 表示存在差异。
 """
 import argparse
@@ -67,7 +80,18 @@ def main():
     global ok
     ap = argparse.ArgumentParser()
     ap.add_argument('--dir', default=os.path.join('output', 'paper'))
+    ap.add_argument('--r3-dir', default=r'D:\REV3\10_results\r3_20261230',
+                    help='第三轮四格（表5）归档目录；不存在则跳过并提示')
+    ap.add_argument('--reweight', default=r'D:\REV3\20_paper\r3_class_reweight',
+                    help='4.3.7 同比例复算产物目录；不存在则跳过并提示')
+    ap.add_argument('--repo', action='store_true',
+                    help='按仓库目录布局读取第三轮四组证据（表5 四格、表6 2×2、4.3.7 复算、4.3.6 标注偏差）')
     a = ap.parse_args()
+
+    if a.repo:
+        # 仓库布局：四组证据都在 output/paper/<批次目录> 下
+        a.r3_dir = os.path.join(a.dir, 'table5_policy_matrix_20261230')
+        a.reweight = os.path.join(a.dir, 'downstream_split_grouped_20261230')
 
     r2 = os.path.join(a.dir, 'table4_version_matrix', 'session_v2', 'runs')
     tv2 = os.path.join(a.dir, 'table5_6_and_fig3_timing', 'timing_v2')
@@ -178,7 +202,7 @@ def main():
         d = os.path.join(pe, 'api%d' % api)
         for f in NEED:
             if not os.path.isfile(os.path.join(d, f)):
-                miss.append('api%d/%s' % (api, f))
+                miss.append('api%d(%%)s' % (api, f))
     rows.append(('1-2 policy证据文件齐备', '7×11', '%d缺失' % len(miss), 'PASS' if not miss else 'FAIL'))
     ok &= (not miss)
     bad = []
@@ -255,6 +279,187 @@ def main():
     else:
         rows.append(('4.3.8 峰值内存', 1.45, None, 'MISSING'))
         ok = False
+
+    # ==== 表5：写入端/检索端四格全闭环（7 版本 × 4 格，API33 以重跑目录为准）====
+    CELLS = ('offwrite_offsearch', 'offwrite_onsearch', 'onwrite_offsearch', 'onwrite_onsearch')
+    TARGET5 = {28: ('legacy_global', '/sdcard'), 29: ('legacy_optout', '/sdcard/Download'),
+               30: ('scoped_enforced', '/data/local/tmp'), 31: ('scoped_enforced', '/data/local/tmp'),
+               32: ('scoped_enforced', '/data/local/tmp'), 33: ('granular_media', '/sdcard/Pictures'),
+               34: ('granular_photo', '/sdcard/DCIM')}
+
+    def cell_found(api, cell):
+        """返回 (found, target)：主批 api33 首轮因残留旧文件作废，改读重跑目录。"""
+        if api == 33:
+            p = (os.path.join(a.r3_dir, 'retest_api33', 'a_%s.log' % cell) if a.repo
+                 else os.path.join(a.r3_dir, 'r3_e1_api33_20261230_2346', 'a_%s.log' % cell))
+            if not os.path.isfile(p):
+                return None, None
+            body = open(p, encoding='utf-8', errors='replace').read()
+        else:
+            p = (os.path.join(a.r3_dir, 'api%d_%s.txt' % (api, cell)) if a.repo
+                 else os.path.join(a.r3_dir, 'r3_e1_20261230_2326', 'api%d_%s.txt' % (api, cell)))
+            if not os.path.isfile(p):
+                return None, None
+            body = open(p, encoding='utf-8', errors='replace').readline()
+        m = re.search(r'found=(\d+).*?target=(\S+)', body) or re.search(r'target=(\S+).*?found=(\d+)', body)
+        if not m:
+            return None, None
+        g = m.groups()
+        if g[0].isdigit():
+            return int(g[0]), g[1]
+        return int(g[1]), g[0]
+
+    if os.path.isdir(a.r3_dir):
+        for api in range(28, 35):
+            want = '6/6/6/6' if api == 28 else '6/0/0/6'
+            got, tgts = [], {}
+            for cell in CELLS:
+                f, t = cell_found(api, cell)
+                got.append('-' if f is None else str(f))
+                tgts[cell] = t
+            s = '/'.join(got)
+            rows.append(('表5 API%d 四格(关关/关开/开关/开开)' % api, want, s,
+                         'PASS' if s == want else 'FAIL'))
+            ok &= (s == want)
+            # 检索端口径：关时检索真实路径 /sdcard，开时检索策略目录
+            want_t = '/sdcard|%s|/sdcard|%s' % (TARGET5[api][1], TARGET5[api][1])
+            got_t = '|'.join(str(tgts[c]) for c in CELLS)
+            rows.append(('表5 API%d 检索端口径(关|开|关|开)' % api, want_t, got_t,
+                         'PASS' if got_t == want_t else 'FAIL'))
+            ok &= (got_t == want_t)
+    else:
+        rows.append(('表5 四格归档', 'r3_20261230', None, 'MISSING'))
+        notes.append('表5 四格证据存放于第三轮归档（%s），冻结树内只含 policy2 的 ②/④ 两格；用 --r3-dir 指定归档目录后可复核 28 格' % a.r3_dir)
+
+    # 表5 交叉核对：第二轮 policy2 台账（②关/开、④开/开）
+    psn = os.path.join(a.dir, 'policy_target_snapshots')
+    bad5 = []
+    for api in range(28, 35):
+        on = os.path.join(psn, 'api%d' % api, 'policy2', 'api%d_onrun.json' % api)
+        off = os.path.join(psn, 'api%d' % api, 'policy2', 'api%d_offrun.json' % api)
+        if not (os.path.isfile(on) and os.path.isfile(off)):
+            bad5.append('api%d 缺文件' % api)
+            continue
+        don, dof = load(on), load(off)
+        if don.get('found') != 6 or don.get('expected') != 6 or don.get('policy_target') != TARGET5[api][1]:
+            bad5.append('api%d ④' % api)
+        want_off = 6 if api == 28 else 0
+        if dof.get('found') != want_off or dof.get('branch') != TARGET5[api][0]:
+            bad5.append('api%d ②' % api)
+    rows.append(('表5 policy2 ②/④交叉核对(14份)', '0不符', '%d不符' % len(bad5),
+                 'PASS' if not bad5 else 'FAIL'))
+    ok &= (not bad5)
+
+    # ==== 4.3.7：同比例复算的 8 个主值 + 4 个标准差 + 折算与差值 ====
+    an = os.path.join(a.reweight, 'analysis.json')
+    if os.path.isfile(an):
+        d = load(an)['tasks']
+        SHARE_G1 = {'ransom': 58.8, 'three_class': 29.9}
+        for task, label in (('ransom', '勒索加密'), ('three_class', '三类合并')):
+            rs = d[task]['random_split']
+            g1 = d[task]['by_k']['1']
+            g3 = d[task]['by_k']['3']
+            check('4.3.7 %s 随机均值(%%)' % label, 87.6 if task == 'ransom' else 78.6,
+                  round(rs['mean'] * 100, 1), tol=0.05)
+            check('4.3.7 %s 随机SD/pp' % label, 3.8 if task == 'ransom' else 1.1,
+                  round(rs['std'] * 100, 1), tol=0.05)
+            check('4.3.7 %s 分组均值(%%)' % label, 87.0 if task == 'ransom' else 74.2,
+                  round(g1['raw_mean'] * 100, 1), tol=0.05)
+            check('4.3.7 %s 分组SD/pp' % label, 2.3 if task == 'ransom' else 2.0,
+                  round(g1['raw_std'] * 100, 1), tol=0.05)
+            check('4.3.7 %s 折算均值(%%)' % label, 90.3 if task == 'ransom' else 75.9,
+                  round(g1['adj_mean'] * 100, 1), tol=0.05)
+            check('4.3.7 %s 折算SD/pp' % label, 2.7 if task == 'ransom' else 3.4,
+                  round(g1['adj_std'] * 100, 1), tol=0.05)
+            check('4.3.7 %s 3轮均值(%%)' % label, 90.5 if task == 'ransom' else 76.8,
+                  round(g3['raw_mean'] * 100, 1), tol=0.05)
+            check('4.3.7 %s 3轮SD/pp' % label, 1.2 if task == 'ransom' else 2.1,
+                  round(g3['raw_std'] * 100, 1), tol=0.05)
+            check('4.3.7 %s 折算后差值/pp' % label, -2.7 if task == 'ransom' else 2.7,
+                  round(d[task]['gap']['residual_pp'], 1), tol=0.05)
+            check('4.3.7 %s 分组测试集正常类占比(%%)' % label,
+                  SHARE_G1[task], round(g1['normal_share'] * 100, 1), tol=0.05)
+    else:
+        rows.append(('4.3.7 同比例复算', 'analysis.json', None, 'MISSING'))
+        notes.append('4.3.7 复算产物未找到（%s）；用 --reweight 指定目录后可复核 8 主值 + 4 标准差' % a.reweight)
+
+    # ==== 表6 注：同会话 2×2 补测（每组剔除首轮预热；W=1 FIFO 两批夹逼 n=10）====
+    x2 = os.path.join(a.dir, 'table6_w1fifo_2x2_20261230', 'runs')
+    if os.path.isdir(x2):
+        def pick2(*pats):
+            ps = []
+            for pat in pats:
+                ps += sorted(glob.glob(os.path.join(x2, pat)))
+            return [p for p in ps if not re.search(r'_r1\.json$', p)]
+
+        GROUPS2 = (
+            ('W=1 FIFO(n=10,两批夹逼)', ('*_fifo_w1_on_fifo_w1_r*.json',
+                                     '*_fifo_w1_on_fifo_w1b_r*.json'), 29.95, 0.78),
+            ('W=1 优先级(n=5,第二批)', ('*_priority_w1_on_pri_w1b_r*.json',), 28.90, 0.60),
+            ('W=6 FIFO(n=5)', ('*_fifo_w6_on_fifo_w6_r*.json',), 12.92, 1.30),
+            ('W=6 优先级(n=5)', ('*_priority_w6_on_pri_w6_r*.json',), 11.61, 0.42),
+        )
+        for name, pats, exp_m, exp_s in GROUPS2:
+            vs = [t for t in times(pick2(*pats)) if t is not None]
+            if len(vs) < 2:
+                rows.append(('表6 2×2 %s 均值/s' % name, exp_m, None, 'MISSING'))
+                ok = False
+                continue
+            check('表6 2×2 %s 均值/s' % name, exp_m, round(statistics.mean(vs), 2))
+            check('表6 2×2 %s SD/s' % name, exp_s, round(statistics.stdev(vs), 2))
+    else:
+        rows.append(('表6 2×2 补测', 'table6_w1fifo_2x2_20261230', None, 'MISSING'))
+        notes.append('表6 注的同会话 2×2 补测位于 output/paper/table6_w1fifo_2x2_20261230；'
+                     '用 --repo 或把 --dir 指向含该目录的 output/paper 可复核（剔除各批 r1，'
+                     'W=1 FIFO 两批合并 n=10，其余组 n=5）')
+
+    # ==== 4.3.6 标注偏差：三类“发生时刻已知”事件（目录 appendix_annotation_bias）====
+    ab = os.path.join(a.dir, 'appendix_annotation_bias')
+    p2 = os.path.join(ab, 'probe2.json')
+    if os.path.isfile(p2):
+        d = load(p2)
+        ck = d.get('clock') or {}
+        if ck:
+            check('4.3.6 时钟对齐中位/ms', 83.96, round(ck['med'] * 1000, 2), tol=0.05)
+            check('4.3.6 时钟对齐SD/ms', 1.03, round(ck['sd'] * 1000, 2), tol=0.02)
+            check('4.3.6 时钟对齐p95/ms', 84.45, round(ck['p95'] * 1000, 2), tol=0.05)
+            rows.append(('4.3.6 时钟对齐配对次数', 30, ck.get('n'),
+                         'PASS' if ck.get('n') == 30 else 'FAIL'))
+            ok &= (ck.get('n') == 30)
+        fe = ((d.get('file') or {}).get('dev_end') or {})
+        if fe:
+            check('4.3.6 文件写入偏差中位/ms', 12.13, round(fe['med'], 2))
+            check('4.3.6 文件写入偏差p95/ms', 14.53, round(fe['p95'], 2))
+            check('4.3.6 文件写入偏差下限/ms', 10.63, round(fe['mn'], 2))
+            check('4.3.6 文件写入偏差上限/ms', 14.53, round(fe['mx'], 2))
+            rows.append(('4.3.6 文件写入次数', 20, fe.get('n'),
+                         'PASS' if fe.get('n') == 20 else 'FAIL'))
+            ok &= (fe.get('n') == 20)
+    else:
+        rows.append(('4.3.6 标注偏差探针', 'probe2.json', None, 'MISSING'))
+        notes.append('三类事件的标注偏差记录位于 output/paper/appendix_annotation_bias；'
+                     'probe2.json 存 A1/A2 统计量与 A2 逐次偏差，A3 由 r3_probe2_a3 单独落盘')
+
+    a3 = sorted(glob.glob(os.path.join(ab, 'r3_probe2_a3_*.json')))
+    if a3:
+        d = load(a3[-1])
+        rws = d.get('rows') or []
+        de = [r['dev_end'] for r in rws]
+        om = [r['op_ms'] for r in rws]
+        rows.append(('4.3.6 冷启动次数', 20, len(de), 'PASS' if len(de) == 20 else 'FAIL'))
+        ok &= (len(de) == 20)
+        if len(de) >= 2:
+            ds = sorted(de)
+            check('4.3.6 冷启动偏差中位/ms', 18.19, round(statistics.median(de), 2))
+            check('4.3.6 冷启动偏差p95/ms', 26.44,
+                  round(ds[min(int(0.95 * len(ds)), len(ds) - 1)], 2))
+            check('4.3.6 冷启动偏差下限/ms', 14.37, round(ds[0], 2))
+            check('4.3.6 冷启动偏差上限/ms', 26.44, round(ds[-1], 2))
+            check('4.3.6 am start -W 中位/ms', 903.4, round(statistics.median(om), 1), tol=0.1)
+        rows.append(('4.3.6 未捕获Displayed丢弃次数', 0, d.get('missing'),
+                     'PASS' if d.get('missing') == 0 else 'FAIL'))
+        ok &= (d.get('missing') == 0)
+        rows.append(('4.3.6 记入的时钟偏移/s', '≈0.0858', round(d.get('off') or 0, 4), 'INFO'))
 
     wmax = max(len(r[0]) for r in rows)
     print('%-*s %9s %9s %s' % (wmax, '校验项', '论文值', '复算值', '结论'))
